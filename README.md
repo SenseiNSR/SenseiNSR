@@ -73,27 +73,27 @@ I am **Nahar Singh Rana**, a Computer Science and Engineering student at **VIT B
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Smart Retail AI</h3>
+      <h3>NEXORA</h3>
       <p>
-        Modular AI/ML application simulating the intelligence layer of an automated retail store. Combines product image classification and customer face recognition (<strong>computer vision</strong>), feedback sentiment analysis (<strong>NLP</strong>), and customer churn prediction in one interactive <strong>Streamlit</strong> dashboard.
+        Multilingual AI content studio, live in production. Turns an idea, article, YouTube video or PDF into platform-ready drafts in English, Hindi, Tamil and Arabic, then schedules and autoposts them to LinkedIn, Threads, Bluesky and Mastodon. Provider-independent <strong>LLM</strong> layer (Gemini, OpenAI, Anthropic) with <strong>Zod</strong>-validated output, row-level security on <strong>Supabase Postgres</strong>, idempotent credit billing, 37 API routes and 30 test suites.
       </p>
       <p>
-        <code>Python</code> <code>Streamlit</code> <code>OpenCV</code> <code>Scikit-Learn</code> <code>Pandas</code> <code>Plotly</code>
+        <code>TypeScript</code> <code>Next.js</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Upstash Redis</code> <code>Vitest</code> <code>Playwright</code>
       </p>
       <p>
-        <a href="https://github.com/SenseiNSR/Smart_retail">Repository</a>
+        <a href="https://nexora-five-smoky.vercel.app">Live app</a> · <a href="https://github.com/SenseiNSR/NEXORA-showcase">Showcase</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Athenaeum</h3>
+      <h3>StockWatcher</h3>
       <p>
-        Web-based library management system that streamlines book cataloguing, member records, and circulation. Includes issue/return workflows through a clean, responsive interface and an interactive analytics dashboard summarising library activity.
+        Watchlist dashboard for Indian stocks (NSE/BSE) with price charts, a news feed and an <strong>"Explain this move"</strong> button. It compares the move with the Nifty 50, checks volume against its 20-day average, and cites the recent headlines most likely behind it. Explains what happened; gives no buy/sell calls.
       </p>
       <p>
-        <code>Python</code> <code>Flask</code> <code>SQLite3</code> <code>JavaScript</code>
+        <code>Python</code> <code>FastAPI</code> <code>yfinance</code> <code>Chart.js</code> <code>pytest</code>
       </p>
       <p>
-        <a href="https://github.com/SenseiNSR/Library_management-">Repository</a>
+        <a href="https://github.com/SenseiNSR/StockWatcher">Repository</a>
       </p>
     </td>
   </tr>
