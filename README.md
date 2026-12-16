@@ -55,7 +55,7 @@ I am **Nahar Singh Rana**, a Computer Science and Engineering student at **VIT B
         <code>Python</code> <code>FastAPI</code> <code>Scikit-Learn</code> <code>TensorFlow</code> <code>Next.js</code> <code>Docker</code>
       </p>
       <p>
-        <a href="https://github.com/SenseiNSR/SENTINEL-X">Repository</a> · <em>Team research prototype</em>
+        <a href="https://github.com/SenseiNSR/SENTINEL-X">Repository</a> · <em>Research Prototype</em>
       </p>
     </td>
     <td width="50%" valign="top">
