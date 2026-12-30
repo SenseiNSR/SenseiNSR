@@ -38,7 +38,7 @@ I am **Nahar Singh Rana**, a Computer Science and Engineering student at **VIT B
 | Domain | Technologies & Patterns |
 | :--- | :--- |
 | **Machine Learning** | `PyTorch` · `TensorFlow / Keras` · `Scikit-Learn` · `Neural Networks` · `Model Benchmarking` |
-| **Computer Vision** | `OpenCV` · `MediaPipe` · `Hand Tracking` · `Image Classification` · `Face Recognition` |
+| **Computer Vision** | `OpenCV` · `Image Classification` · `Face Recognition` |
 | **Full-Stack Development** | `React.js` · `Next.js` · `JavaScript` · `Tailwind CSS` · `Flask` · `FastAPI` · `Streamlit` · `WebSockets` |
 | **Data & Databases** | `MongoDB` · `SQL` · `SQLite3` · `Pandas` · `Plotly` · `Data Analysis` |
 
@@ -59,15 +59,15 @@ I am **Nahar Singh Rana**, a Computer Science and Engineering student at **VIT B
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Gesture-Aid</h3>
+      <h3>Payments Ledger</h3>
       <p>
-        Real-time sign language translator that tracks hands in 3D with <strong>MediaPipe</strong> and recognises dynamic gestures with a <strong>PyTorch LSTM</strong>. Uses temporal smoothing and debouncing for stable predictions, builds sentences progressively, and speaks them aloud with offline text-to-speech.
+        Double-entry ledger that moves money without double charges, overdrafts or lost history. <strong>Idempotent</strong> transfers, ordered row locks and rules enforced inside <strong>PostgreSQL</strong>. 22 tests, including 20 simultaneous retries that charge once, plus a live dashboard.
       </p>
       <p>
-        <code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>MediaPipe</code> <code>CustomTkinter</code> <code>pyttsx3</code>
+        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>GitHub Actions</code> <code>pytest</code>
       </p>
       <p>
-        <a href="https://github.com/SenseiNSR/gesture_aid">Repository</a>
+        <a href="https://github.com/SenseiNSR/payments-ledger">Repository</a>
       </p>
     </td>
   </tr>
@@ -94,6 +94,20 @@ I am **Nahar Singh Rana**, a Computer Science and Engineering student at **VIT B
       </p>
       <p>
         <a href="https://github.com/SenseiNSR/StockWatcher">Repository</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Credit Risk API</h3>
+      <p>
+        Predicts missed card payments and explains every approve, review or decline decision with exact <strong>Shapley values</strong>. Cost-based cut-offs lowered decision cost by <strong>48%</strong> against approving everyone, on 5,993 held-out customers. Includes a calibration and fairness report.
+      </p>
+      <p>
+        <code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>pandas</code> <code>Docker</code> <code>pytest</code>
+      </p>
+      <p>
+        <a href="https://github.com/SenseiNSR/credit-risk-api">Repository</a>
       </p>
     </td>
   </tr>
